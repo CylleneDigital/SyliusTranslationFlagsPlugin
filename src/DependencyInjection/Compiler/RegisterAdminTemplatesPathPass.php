@@ -38,7 +38,8 @@ final class RegisterAdminTemplatesPathPass implements CompilerPassInterface
         }
 
         foreach ($calls as $index => [$method, $arguments]) {
-            if ('addPath' === $method && [$coreTemplatesPath, 'SyliusAdmin'] === $arguments) {
+            // Since Symfony 8.2, TwigBundle passes a third argument to addPath().
+            if ('addPath' === $method && [$coreTemplatesPath, 'SyliusAdmin'] === array_slice($arguments, 0, 2)) {
                 array_splice($calls, $index, 0, [['addPath', [$this->templatesPath, 'SyliusAdmin']]]);
                 $loader->setMethodCalls($calls);
 
