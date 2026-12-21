@@ -8,4 +8,4 @@ accordion or the locales list no longer renders the way the host expects, or a h
 override of them, or of the shared label, stops applying - silently. Every break must therefore be
 written here before it is released, together with the exact manoeuvre to carry out.
 
-`v1.0.0` is the first release: there is nothing to upgrade from yet.
+`1.x` is the first major version: upgrading from one `1.x` release to another requires no change.
