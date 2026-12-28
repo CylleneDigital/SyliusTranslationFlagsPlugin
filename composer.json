@@ -32,7 +32,7 @@
         "twig/twig": "^3.21"
     },
     "require-dev": {
-        "api-platform/metadata": "^4.2.1 || ~5.0.0",
+        "api-platform/metadata": "^5.1.0",
         "phpstan/phpstan": "^2.2",
         "phpunit/phpunit": "^12.2",
         "sylius-labs/coding-standard": "^4.4",
